@@ -1,0 +1,42 @@
+Guia de Estudos
+
+1. Introdução à Programação
+   - Conceitos básicos de programação
+   - Tipos de dados e variáveis
+   - Estruturas de controle (condicionais e loops)
+   - Funções e procedimentos
+2. Programação Orientada a Objetos
+   - Conceitos de classes e objetos
+   - Encapsulamento, herança e polimorfismo
+   - Design de classes e diagramas UML
+3. Estruturas de Dados
+   - Listas, pilhas, filas e árvores
+   - Algoritmos de busca e ordenação
+   - Complexidade de algoritmos
+4. Desenvolvimento Web
+   - HTML, CSS e JavaScript
+   - Frameworks e bibliotecas (React, Angular, Vue)
+   - Backend com Node.js, Django ou Flask
+5. Banco de Dados
+   - Modelagem de dados e SQL
+   - NoSQL e bancos de dados orientados a documentos
+   - Integração de bancos de dados com aplicações
+6. Desenvolvimento Mobile
+   - Plataformas Android e iOS
+   - Desenvolvimento com Flutter ou React Native
+   - Publicação de aplicativos nas lojas
+7. DevOps e Cloud Computing
+   - Conceitos de DevOps e CI/CD
+   - Serviços de nuvem (AWS, Azure, Google Cloud)
+   - Contêineres e orquestração (Docker, Kubernetes)
+8. Segurança da Informação
+   - Princípios de segurança e criptografia
+   - Vulnerabilidades comuns e mitigação
+   - Testes de penetração e análise de segurança
+9. Inteligência Artificial e Machine Learning
+   - Fundamentos de IA e ML
+   - Algoritmos de aprendizado supervisionado e não supervisionado
+   - Aplicações práticas de IA e ML
+10. Projetos Práticos - Desenvolvimento de projetos do início ao fim - Colaboração em equipe e controle de versão (Git)  
+     - Apresentação e documentação de projetos  
+    Este guia de estudos é uma estrutura geral para aprender programação e desenvolvimento de software. Cada tópico pode ser aprofundado com recursos adicionais, como livros, cursos online, tutoriais e prática constante. O importante é manter a consistência e a curiosidade ao longo do processo de aprendizado.
